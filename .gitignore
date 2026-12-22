@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/scripts/
+!/scripts/watch.py
+!/scripts/test_watch.py
+!/scripts/Schedule.ps1
+!/references/
+!/references/sources.json
+!/agents/
+!/agents/openai.yaml
+!/scripts/archive.py
+!/scripts/test_archive.py
+!/Download.cmd

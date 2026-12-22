@@ -1,0 +1,4 @@
+interface:
+  display_name: "AU Construction Watch"
+  short_description: "Track Australian construction legislation and revisions"
+  default_prompt: "Use $au-construction-watch to check official Australian construction sources and flag changes for review."

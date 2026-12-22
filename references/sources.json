@@ -1,0 +1,260 @@
+[
+  {
+    "id": "AU01",
+    "area": "National model",
+    "name": "Construction work",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-construction-work",
+    "formats": [
+      "pdf",
+      "docx"
+    ]
+  },
+  {
+    "id": "AU02",
+    "area": "National model",
+    "name": "Excavation work",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-excavation-work",
+    "formats": [
+      "pdf",
+      "docx"
+    ]
+  },
+  {
+    "id": "AU03",
+    "area": "National model",
+    "name": "Demolition work",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-demolition-work",
+    "formats": [
+      "pdf",
+      "docx"
+    ]
+  },
+  {
+    "id": "AU05",
+    "area": "National model",
+    "name": "Managing the risks of plant in the workplace",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-managing-risks-plant-workplace",
+    "formats": [
+      "pdf",
+      "docx"
+    ]
+  },
+  {
+    "id": "AU06",
+    "area": "National model",
+    "name": "Safe design of structures",
+    "kind": "Authority and asset",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-safe-design-structures",
+    "formats": [
+      "pdf",
+      "docx"
+    ]
+  },
+  {
+    "id": "AU14",
+    "area": "NSW",
+    "name": "Work Health and Safety Act 2011 No 10",
+    "kind": "Legislation",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2011-010"
+  },
+  {
+    "id": "AU15",
+    "area": "NSW",
+    "name": "Work Health and Safety Regulation 2025",
+    "kind": "Legislation",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/sl-2025-0440"
+  },
+  {
+    "id": "AU18",
+    "area": "Commonwealth",
+    "name": "Work Health and Safety Act 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.gov.au/C2011A00137/latest/text"
+  },
+  {
+    "id": "R20",
+    "area": "VIC",
+    "name": "Occupational Health and Safety Act 2004",
+    "kind": "Legislation",
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/occupational-health-and-safety-act-2004/045"
+  },
+  {
+    "id": "R21",
+    "area": "VIC",
+    "name": "Occupational Health and Safety Regulations 2017",
+    "kind": "Legislation",
+    "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017/019"
+  },
+  {
+    "id": "R22",
+    "area": "QLD",
+    "name": "Work Health and Safety Act 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2011-018"
+  },
+  {
+    "id": "R23",
+    "area": "QLD",
+    "name": "Work Health and Safety Regulation 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/sl-2011-0240"
+  },
+  {
+    "id": "R24",
+    "area": "WA",
+    "name": "Work Health and Safety Act 2020",
+    "kind": "Legislation",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147282.html"
+  },
+  {
+    "id": "R25",
+    "area": "WA",
+    "name": "Work Health and Safety (General) Regulations 2022",
+    "kind": "Legislation",
+    "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_s53267.html"
+  },
+  {
+    "id": "R26",
+    "area": "SA",
+    "name": "Work Health and Safety Act 2012",
+    "kind": "Legislation",
+    "url": "https://www.legislation.sa.gov.au/lz?path=%2FC%2FA%2Fwork-health-and-safety-act-2012"
+  },
+  {
+    "id": "R27-3",
+    "area": "SA",
+    "name": "Work Health and Safety Regulations 2012",
+    "kind": "Legislation",
+    "url": "https://www.legislation.sa.gov.au/lz?path=%2FC%2FR%2FWork+Health+and+Safety+Regulations+2012"
+  },
+  {
+    "id": "R28",
+    "area": "TAS",
+    "name": "Work Health and Safety Act 2012",
+    "kind": "Legislation",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/current/act-2012-001"
+  },
+  {
+    "id": "R29",
+    "area": "TAS",
+    "name": "Work Health and Safety Regulations 2022",
+    "kind": "Legislation",
+    "url": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/sr-2022-109"
+  },
+  {
+    "id": "R30",
+    "area": "ACT",
+    "name": "Work Health and Safety Act 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.act.gov.au/a/2011-35"
+  },
+  {
+    "id": "R31",
+    "area": "ACT",
+    "name": "Work Health and Safety Regulation 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.act.gov.au/sl/2011-36/default.asp"
+  },
+  {
+    "id": "R34",
+    "area": "Commonwealth",
+    "name": "Work Health and Safety Regulations 2011",
+    "kind": "Legislation",
+    "url": "https://www.legislation.gov.au/Series/F2011L02664"
+  },
+  {
+    "id": "R41-2",
+    "area": "NSW",
+    "name": "Standards and specifications",
+    "kind": "Authority and asset",
+    "url": "https://www.sydneywater.com.au/build-develop/developing/standards-specifications.html"
+  },
+  {
+    "id": "R43",
+    "area": "NSW",
+    "name": "Waste classification guidelines",
+    "kind": "Environment",
+    "url": "https://www.epa.nsw.gov.au/Your-environment/Waste/classifying-waste/waste-classification-guidelines"
+  },
+  {
+    "id": "R57",
+    "area": "National",
+    "name": "Legislation - Rail Safety National Law & related legislation",
+    "kind": "Legislation",
+    "url": "https://www.onrsr.com.au/publications/rail-safety-national-law-related-legislation"
+  },
+  {
+    "id": "R75",
+    "area": "National",
+    "name": "Codes of Practice",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/law-and-regulation/codes-practice"
+  },
+  {
+    "id": "R79",
+    "area": "VIC",
+    "name": "Civil construction, building and demolition guide",
+    "kind": "Environment",
+    "url": "https://www.epa.vic.gov.au/18341-civil-construction-building-and-demolition-guide"
+  },
+  {
+    "id": "R80",
+    "area": "QLD",
+    "name": "Waste tracking obligations",
+    "kind": "Environment",
+    "url": "https://www.business.qld.gov.au/running-business/environment/waste-management/waste-tracking"
+  },
+  {
+    "id": "R82-1",
+    "area": "National",
+    "name": "PFAS National Environmental Management Plan 3.1 - DCCEEW",
+    "kind": "Environment",
+    "url": "https://www.dcceew.gov.au/environment/protection/publications/pfas-nemp-3"
+  },
+  {
+    "id": "R86",
+    "area": "National",
+    "name": "Model Code of Practice: Confined spaces",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-confined-spaces"
+  },
+  {
+    "id": "R87",
+    "area": "National",
+    "name": "Model Code of Practice: How to manage and control asbestos in the workplace",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-how-manage-and-control-asbestos-workplace"
+  },
+  {
+    "id": "R88",
+    "area": "National",
+    "name": "Model Code of Practice: Managing risks of respirable crystalline silica in the workplace",
+    "kind": "Safety and guidance",
+    "url": "https://www.safeworkaustralia.gov.au/doc/model-code-practice-managing-risks-respirable-crystalline-silica-workplace"
+  },
+  {
+    "id": "R96-1",
+    "area": "QLD",
+    "name": "Specifications Index (Department of Transport and Main Roads)",
+    "kind": "Authority and asset",
+    "url": "https://www.tmr.qld.gov.au/business-industry/Technical-standards-publications/Specifications/Specifications-Index.aspx"
+  },
+  {
+    "id": "NT81",
+    "area": "NT",
+    "name": "Work Health and Safety (National Uniform Legislation) Act 2011",
+    "kind": "Legislation",
+    "url": "https://legislation.nt.gov.au/Legislation/WORK-HEALTH-AND-SAFETY-NATIONAL-UNIFORM-LEGISLATION-ACT-2011"
+  },
+  {
+    "id": "NT82",
+    "area": "NT",
+    "name": "Work Health and Safety (National Uniform Legislation) Regulations 2011",
+    "kind": "Legislation",
+    "url": "https://legislation.nt.gov.au/Legislation/WORK-HEALTH-AND-SAFETY-NATIONAL-UNIFORM-LEGISLATION-REGULATIONS-2011"
+  }
+]
